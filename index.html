@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo – VIBRANIUM</title>
+
+  <style>
+    :root{
+      --bg: #4b4b4b;
+      --card: #000000;
+      --text: #ffffff;
+      --muted: #645b5b;
+      --shadow: 0 6px 20px rgba(0,0,0,.06);
+      --radius: 14px;
+    }
+
+    *{ box-sizing: border-box; }
+
+    body{
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header{
+      padding: 28px 18px 6px;
+      text-align: center;
+    }
+
+    header h1{
+      margin: 0;
+      font-size: clamp(1.2rem, 1.2rem + 1.2vw, 2rem);
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    .gallery{
+      width: min(1200px, 96vw);
+      margin: 18px auto 48px;
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 18px;
+    }
+
+    @media (min-width: 560px){
+      .gallery{ grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 900px){
+      .gallery{ grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .card{
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .card:hover{
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(0,0,0,.08);
+    }
+
+    .card img{
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+      background: #bec0c4;
+    }
+
+    .caption{
+      padding: 12px 14px 16px;
+      border-top: 1px solid #eef0f3;
+    }
+
+    .caption h3{
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .caption p{
+      margin: 6px 0 0;
+      font-size: .9rem;
+      color: var(--muted);
+    }
+
+    /* La primera tarjeta NO lleva título */
+    .card--no-title .caption{ display:none; border-top:none; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>CATALOGO VIBRANIUM</h1>
+  </header>
+
+  <main class="gallery">
+
+
+    <!-- 2 -->
+    <article class="card">
+      <img src="Imagen1.jpg" alt="Accesorio 2" />
+      <div class="caption">
+        <h3>CADENA EN CRUZ</h3>
+        <p>Plateada</p>
+        <p>80.000</p>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="card">
+      <img src="Imagen2.jpg" alt="Accesorio 3" />
+      <div class="caption">
+        <h3>CADENA EN CRUZ</h3>
+        <p>Negra</p>
+        <p>80.000</p>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="card">
+      <img src="Imagen3.jpg" alt="Accesorio 4" />
+      <div class="caption">
+        <h3>CADENA EN CRUZ</h3>
+        <p>Dorada.</p>
+        <p>80.000</p>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="card">
+      <img src="Imagen4.jpg" alt="Accesorio 5" />
+      <div class="caption">
+        <h3>PULSERAS TRENZADAS</h3>
+        <p>Marron/Negra</p>
+        <p>45.000</p>
+      </div>
+    </article>
+
+    <!-- 6 -->
+    <article class="card">
+      <img src="Imagen5.jpg" alt="Accesorio 6" />
+      <div class="caption">
+        <h3>PULSERAS ELASTICAS</h3>
+        <p>Marron/Blanca/Crema</p>
+        <p>40.000</p>
+      </div>
+    </article>
+
+    <!-- 7 -->
+    <article class="card">
+      <img src="Imagen7.jpg" alt="Accesorio 7" />
+      <div class="caption">
+        <h3>PULSERAS ELASTICAS</h3>
+        <p>Negra</p>
+        <p>40.000</p>
+      </div>
+    </article>
+
+    <!-- 8 -->
+    <article class="card">
+      <img src="Imagen6.jpg" alt="Accesorio 8" />
+      <div class="caption">
+        <h3>PULSERAS VINTAGE</h3>
+        <p>Marron/Negra</p>
+        <p>Elasticas: 40.000</p>
+        <p>Cuerda: 55.000</p>
+      </div>
+    </article>
+
+    <!-- 9 -->
+    <article class="card">
+      <img src="Imagen8.jpg" alt="Accesorio 9" />
+      <div class="caption">
+        <h3>PULSERAS MINIMALISTA</h3>
+        <p>Marron</p>
+        <P>55.000</P>
+      </div>
+    </article>
+
+    <!-- 10 -->
+    <article class="card">
+      <img src="Imagen9.jpg" alt="Accesorio 10" />
+      <div class="caption">
+        <h3>PULSERAS MINIMALISTA</h3>
+        <p>Negra</p>
+        <p>55.000</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
